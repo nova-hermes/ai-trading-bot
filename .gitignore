@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Data & Models (too large for git)
+Kronos/
+TradingAgents/
+data/
+*.csv
+*.parquet
+
+# API Keys & Secrets
+.env
+*.key
+*.pem
+
+# Results & Cache
+results/
+__pycache__
+*.log
+/tmp/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Hugging Face cache
+.cache/
